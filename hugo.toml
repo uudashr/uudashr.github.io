@@ -13,7 +13,7 @@ tag = "tags"
 dir = ":cacheDir/images"
 
 [params]
-description = "Software architect and engineering leader building high-scale distributed systems — sharing the craft of doing it well."
+description = "22 years of building software and distributed systems. Exploring agent harnesses, verification, and the software factory."
 author = "Nuruddin Ashr"
 email = "uudashr@gmail.com"
 location = "Bogor, Indonesia"
@@ -41,7 +41,7 @@ inputPosition = "bottom"
 
 [params.homeInfoParams]
 Title = "Still figuring out, at scale."
-Content = "Notes on Go, static analysis, distributed systems, and engineering leadership — software treated like a craft."
+Content = "Notes on Go tooling, distributed systems, Rust, and what I'm learning about agent harnesses — software treated like a craft."
 
 [[params.socialIcons]]
 name = "github"
