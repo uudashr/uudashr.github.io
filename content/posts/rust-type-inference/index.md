@@ -5,7 +5,10 @@ title = 'Rust Type Inference'
 description = "How Rust infers a let binding's type from later uses, and when the compiler needs an annotation"
 tags = ['rust', 'notes']
 comments = true
+images = ['inference.png']
 +++
+
+![Two Vec<u8> values: one annotated, one inferred from a later push](inference.png)
 
 In Rust, a type is known at compile time. On a `let` you can **omit the annotation** and let the compiler infer it from how the value is used.
 
