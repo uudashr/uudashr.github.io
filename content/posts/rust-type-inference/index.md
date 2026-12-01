@@ -8,7 +8,7 @@ comments = true
 images = ['inference.png']
 +++
 
-![Two Vec<u8> values: one annotated, one inferred from a later push](inference.png)
+![Two vectors of u8: one annotated, one inferred from a later push](inference.png)
 
 In Rust, a type is known at compile time. On a `let` you can **omit the annotation** and let the compiler infer it from how the value is used.
 
