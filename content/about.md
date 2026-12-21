@@ -16,9 +16,9 @@ I live in Indonesia, where it rains most afternoons, and I write mostly Go — l
 open in the window beside it. Twenty-two years is also long enough to be a beginner again, which
 I've now been twice, both times on purpose.
 
-> I build systems the way I'd want to build anything worth building — with good architecture and
-> design, **treated like a craft**. I care about learning, sharing knowledge, and experimenting to
-> find better solutions.
+> I build systems the way I'd want to maintain them — sound architecture and design, **treated
+> like a craft**. I care about learning, sharing knowledge, and experimenting to find better
+> solutions.
 
 ## What I'm exploring now
 
@@ -41,7 +41,7 @@ Not a roadmap and not a promise — this is what I read, test, and use daily, an
 
 ## The idea I keep coming back to
 
-Most of the work I'm proudest of has the same shape: **turning a judgement humans make by feel into
+The work I value most has the same shape: **turning a judgement humans make by feel into
 something a machine can check.** "This function is too clever to maintain" became
 [`gocognit`](https://github.com/uudashr/gocognit). "This interface is doing too much" became
 [`iface`](https://github.com/uudashr/iface). An unreliable telecom protocol became
