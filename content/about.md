@@ -104,5 +104,5 @@ it's stuck.
 Dates, employers, and numbers live on [LinkedIn](https://www.linkedin.com/in/uudashr/) and
 [GitHub](https://github.com/uudashr).
 
-- [Email](mailto:uudashr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/uudashr/) ·
+- [uudashr@gmail.com](mailto:uudashr@gmail.com) · [LinkedIn](https://www.linkedin.com/in/uudashr/) ·
   [GitHub](https://github.com/uudashr) · [X](https://x.com/uudashr) · [the blog](/posts/)

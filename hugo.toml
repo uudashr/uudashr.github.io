@@ -1,6 +1,6 @@
 baseURL = "https://uudashr.github.io/"
 locale = "en-us"
-title = "Still figuring out, at scale"
+title = "Nuruddin Ashr — Still figuring out, at scale"
 theme = "PaperMod"
 enableRobotsTXT = true
 enableGitInfo = true
@@ -23,11 +23,16 @@ ShowReadingTime = true
 ShowToc = true
 ShowBreadCrumbs = true
 
+[params.label]
+  text = "Still figuring out, at scale"
+
 [params.schema]
   publisherType = "Person"
   sameAs = [
     "https://github.com/uudashr",
     "https://www.linkedin.com/in/uudashr/",
+    "https://x.com/uudashr",
+    "https://stackoverflow.com/users/115997/uudashr",
   ]
 
 [params.giscus]
