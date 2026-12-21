@@ -65,10 +65,10 @@ messaging component is built on.
 - [`jquery-linkify`](https://github.com/uudashr/jquery-linkify) — 2011, made URLs and hashtags
 clickable. Someone once sent me an XSS fix I hadn't thought of, which is still my favourite kind of
 pull request.
-- **Contributions** — [golangci-lint](https://github.com/golangci/golangci-lint) has shipped gocognit
-and iface as first-class linters since 2019 and 2024; 21 commits to the VS Code Go extension while it
-lived in Microsoft's repo; and fixes to [rest.nvim](https://github.com/rest-nvim/rest.nvim) and
-[Square's picasso](https://github.com/square/picasso).
+- **Contributions** — [golangci-lint](https://github.com/golangci/golangci-lint): gocognit and iface
+have shipped as first-class linters since 2019 and 2024. Contributor to the [VS Code Go
+extension](https://github.com/golang/vscode-go) (2017–2018): Go module support, package listing, and
+test and completion fixes.
 
 ## How I work
 
