@@ -16,9 +16,9 @@ I live in Indonesia, where it rains most afternoons, and I write mostly Go — l
 open in the window beside it. Twenty-two years is also long enough to be a beginner again, which
 I've now been twice, both times on purpose.
 
-> I build systems the way I'd want to maintain them — sound architecture and design, **treated
-> like a craft**. I care about learning, sharing knowledge, and experimenting to find better
-> solutions.
+> I care about the whole system — from architecture and design down to code and automation — and I
+> want it **beautiful** the way a good physical product is: form, function, and every detail well
+> crafted. I care about learning, sharing knowledge, and experimenting to find better solutions.
 
 ## What I'm exploring now
 
