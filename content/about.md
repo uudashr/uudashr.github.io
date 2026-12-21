@@ -31,7 +31,7 @@ Not a roadmap and not a promise — this is what I read, test, and use daily, an
   the bottleneck and proof becomes it. Property-based tests, differential tests against the old
   system, static analysis as a gate the generated code cannot edit. I'm testing that on my own
   projects; it's an argument I'm making, not a product I'm selling.
-- **Rust.** Learning it properly — ownership, concurrency, the standard library — small tools first.
+- **Rust.** Studying it properly — ownership, concurrency, the standard library — small tools first.
   I think a good share of the next round of agent and systems infrastructure will be written in it,
   and I'd rather be able to read that code than guess at it.
 - **The software factory.** How a team goes from "an agent helped me" to "the pipeline produces,
