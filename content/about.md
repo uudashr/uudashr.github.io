@@ -13,7 +13,7 @@ East, before that five at Grab, Kudo included, and before that Yahoo. Earlier st
 company where I built the SMS gateway that grew from 7 million subscribers to 31 million.
 
 I live in Indonesia, where it rains most afternoons, and I write mostly Go — lately with an agent
-open in the window beside it. Twenty-plus years is also long enough to be a beginner again, which
+open in the window beside it. 22+ years is also long enough to be a beginner again, which
 I've now been twice, both times on purpose.
 
 > I build systems as art — from architecture and design down to the code, well crafted. I care
