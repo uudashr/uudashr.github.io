@@ -1,6 +1,6 @@
 +++
 title = "About"
-description = "Nuruddin Ashr (uudashr) — senior/staff backend engineer and former engineering manager. 22 years in Go, distributed systems, and open source; ex-Careem (Uber), ex-Grab."
+description = "Nuruddin Ashr (uudashr) — senior/staff backend engineer and former engineering manager. 22+ years in Go, distributed systems, and open source; ex-Careem (Uber), ex-Grab."
 date = "2026-09-02T16:00:00+07:00"
 draft = false
 hideMeta = true
@@ -8,12 +8,12 @@ hideMeta = true
 
 ## Hi, I'm Nuruddin Ashr (`uudashr`)
 
-I've been building software for 22 years — most recently two years at Careem (Uber) in the Middle
+I've been building software for 22+ years — most recently two years at Careem (Uber) in the Middle
 East, before that five at Grab, Kudo included, and before that Yahoo. Earlier still, a telecom
 company where I built the SMS gateway that grew from 7 million subscribers to 31 million.
 
 I live in Indonesia, where it rains most afternoons, and I write mostly Go — lately with an agent
-open in the window beside it. Twenty-two years is also long enough to be a beginner again, which
+open in the window beside it. Twenty-plus years is also long enough to be a beginner again, which
 I've now been twice, both times on purpose.
 
 > I build systems as art — from architecture and design down to the code, well crafted. I care

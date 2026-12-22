@@ -13,7 +13,7 @@ tag = "tags"
 dir = ":cacheDir/images"
 
 [params]
-description = "22 years of building software and distributed systems. Exploring agent harnesses, verification, and the software factory."
+description = "22+ years of building software and distributed systems. Exploring agent harnesses, verification, and the software factory."
 author = "Nuruddin Ashr"
 location = "Bogor, Indonesia"
 defaultTheme = "auto"
