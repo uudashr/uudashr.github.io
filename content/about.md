@@ -1,6 +1,6 @@
 +++
 title = "About"
-description = "Nuruddin Ashr (uudashr) — 22 years of building software and distributed systems, exploring agent harnesses and what verification looks like when agents write the code."
+description = "Nuruddin Ashr (uudashr) — senior/staff backend engineer and former engineering manager. 22 years in Go, distributed systems, and open source; ex-Careem (Uber), ex-Grab."
 date = "2026-09-02T16:00:00+07:00"
 draft = false
 hideMeta = true
