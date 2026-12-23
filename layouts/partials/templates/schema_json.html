@@ -1,3 +1,4 @@
+{{/* Local override of PaperMod schema_json: Person.image+publisher logo use android-chrome-512x512.png; also carries alternateName/homeLocation. */}}
 {{ if .IsHome }}
 <script type="application/ld+json">
 {
@@ -17,9 +18,9 @@
   },
   "description": {{ site.Params.description | plainify | truncate 180 | safeHTML }},
   {{- if (eq site.Params.schema.publisherType "Person") }}
-  "image": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
+  "image": {{ "android-chrome-512x512.png" | absURL }},
   {{- else }}
-  "logo": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }},
+  "logo": {{ "android-chrome-512x512.png" | absURL }},
   {{- end }}
   "sameAs": [
     {{- if site.Params.schema.sameAs }}
@@ -128,7 +129,7 @@
     "name": {{ site.Params.author | default site.Title }},
     "logo": {
       "@type": "ImageObject",
-      "url": {{ site.Params.assets.favicon | default "favicon.ico" | absURL }}
+      "url": {{ "android-chrome-512x512.png" | absURL }}
     }
   }
 }

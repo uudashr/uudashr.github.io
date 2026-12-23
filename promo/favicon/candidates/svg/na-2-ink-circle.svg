@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .bg { fill: #2e2e33; }
+    .fg { fill: #f7f6f3; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #f7f6f3; }
+      .fg { fill: #2e2e33; }
+    }
+  </style>
+  <circle cx="32" cy="32" r="32" class="bg"/>
+  <path d="M12.5 22.78H18.67L23.94 32.13H24.04L23.78 22.78H29.67V41.22H23.34L18.23 32.42H18.13L18.39 41.22H12.5Z M37.72 22.78H44.31L51.5 41.22H44.75L43.79 38.51H37.93L37.02 41.22H30.45ZM40.92 29.21 39.41 33.77H42.41Z" class="fg"/>
+</svg>

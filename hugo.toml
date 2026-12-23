@@ -1,5 +1,5 @@
 baseURL = "https://uudashr.github.io/"
-locale = "en-us"
+locale = "en-US"
 title = "Nuruddin Ashr — Still figuring out, at scale"
 theme = "PaperMod"
 enableRobotsTXT = true

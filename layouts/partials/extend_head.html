@@ -1,4 +1,6 @@
+{{/* Local additions: webmanifest + adaptive SVG favicon link (Hugo/PaperMod favicon block only emits ico/png/apple/mask). */}}
 <link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+<link rel="icon" type="image/svg+xml" href="{{ "favicon.svg" | relURL }}">
 {{- if hugo.IsProduction -}}
 <script data-goatcounter="https://uudashr.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 {{- end -}}
