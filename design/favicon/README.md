@@ -20,7 +20,7 @@ Typography: Avenir Next Heavy, outlined to paths (no font dependency in any SVG)
 
 ## Candidates
 
-### NA family — `previews/na-options.png`
+### NA family — `archive/previews/na-options.png`
 
 | id | name | idea |
 |---|---|---|
@@ -29,7 +29,7 @@ Typography: Avenir Next Heavy, outlined to paths (no font dependency in any SVG)
 | `na-3-outline` | Outline tile | Paper tile, ink border + ink "NA"; dark flips to ink tile with paper ring. Lighter, editorial feel. |
 | `na-4-ember` | Ember tile | Burnt-orange tile, paper "NA". Same in both themes. Most distinctive / energetic. |
 
-### u family — `previews/u-options.png`
+### u family — `archive/previews/u-options.png`
 
 | id | name | idea |
 |---|---|---|
@@ -41,10 +41,12 @@ Typography: Avenir Next Heavy, outlined to paths (no font dependency in any SVG)
 
 ## Files
 
-- `candidates/svg/<id>.svg` — adaptive SVG (embedded `prefers-color-scheme: dark`; Chrome, Firefox, Safari 26). Use as the primary icon.
-- `candidates/png/<id>-{light,dark}-{32,512}.png` — previews / fallbacks.
-- `previews/na-options.png`, `previews/u-options.png` — per-option sheet: 200px light + dark, 16px zoomed 5× on chrome colors, real-size 16px strip.
-- `previews/all-light.png` — all 9 at a glance.
+- `app-icon.svg` — source for the maskable app icons (h=29 safe-circle variant).
+- `archive/candidates/svg/<id>.svg` — adaptive SVG candidates (embedded `prefers-color-scheme: dark`; Chrome, Firefox, Safari 26).
+- `archive/previews/na-options.png`, `archive/previews/u-options.png` — per-option sheet: 200px light + dark, 16px zoomed 5× on chrome colors, real-size 16px strip.
+- `archive/previews/all-light.png`, `archive/previews/adopted-final.png` — overview / final rendering.
+
+Candidate PNG exports were pruned on 2026-12-27 (SVG candidates + preview sheets retained).
 
 ## Adopted assets (static/)
 
