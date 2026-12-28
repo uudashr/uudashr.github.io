@@ -45,7 +45,7 @@ inputPosition = "bottom"
 
 [params.homeInfoParams]
 Title = "Still figuring out, at scale."
-Content = "Notes on Go tooling, distributed systems, Rust, and what I'm learning about agent harnesses — software treated like a craft."
+Content = "Writing about Go and software architecture, distributed systems at scale, and what I'm learning from Rust and agent harnesses — software treated like a craft."
 
 [[params.socialIcons]]
 name = "github"
