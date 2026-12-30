@@ -3,7 +3,7 @@ date = '2026-11-30T14:30:41+07:00'
 draft = false
 title = 'Rust Type Inference'
 description = "How Rust infers a let binding's type from later uses, and when the compiler needs an annotation"
-tags = ['rust', 'notes']
+tags = ['rust']
 comments = true
 images = ['inference.png']
 +++
